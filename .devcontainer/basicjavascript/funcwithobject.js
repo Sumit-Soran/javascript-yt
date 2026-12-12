@@ -32,3 +32,22 @@ function handleObject(anyobject){
 }
 
 handleObject(user)  //isse function ko call krte h 
+// ya direct object bhi pass kr sakte h 
+
+handleObject({
+    username: "sam",
+    age:112
+})
+
+
+//====================================
+
+//aaray ko pass krke dekhte h function me
+
+const myNewArray = [200,400,100,300]
+
+function returnSecondValue (getarray){
+return getarray[1]
+}
+
+console.log(returnSecondValue(myNewArray));
