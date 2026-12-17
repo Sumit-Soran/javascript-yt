@@ -56,3 +56,19 @@ console.log(usern)
 //console.log(user)
 
 
+//==========**************intresting+++++++++++++
+
+
+function addone(num){
+ return num+1   
+}
+
+console.log(addone(5)) //function ko call krane ke liye 
+
+//ya aese bhi kr sakte h 
+
+const addTwo = function(num){
+    return num +2
+}
+
+console.log(addTwo(5))
