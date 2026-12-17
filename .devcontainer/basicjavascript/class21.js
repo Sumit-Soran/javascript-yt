@@ -22,3 +22,37 @@ console.log(a);
 
 //=============class 22===
 
+function one(){
+    const username = "Sumit"
+
+    // nested scope =>function ke andar function
+
+    function two (){
+        const website = "Youtube"
+       console.log(username)
+    }
+   // console.log(website)  ye nahi ho sakta kyuki one wala bada h chota kr sakta h bade ko call par bada nahi kar sakta 
+
+    two ()
+}
+
+ one()
+
+ //ye hota h function jese jese chota bacha mang sakta h chiz bade se par bada mangega to use khud sharam aayegi 
+
+
+
+ //===========================******************======================
+
+ if(true){
+    const usern = "JAAT"
+if(usern ==="JAAT") {
+const user = "Youtube"
+   console.log(usern + user)
+}
+console.log(usern)
+}
+
+//console.log(user)
+
+
