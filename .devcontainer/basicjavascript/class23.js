@@ -15,3 +15,5 @@
 (function chai (){
     console.log(`DB cconnected`)
 })()
+
+
