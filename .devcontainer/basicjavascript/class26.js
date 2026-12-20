@@ -52,7 +52,37 @@ if (point > 100) {
 
 const balance = 1000
 if (balance > 500) console.log("true"),console.log("test2");  //bina scope ke bhi likh sakte h 
+//upar jo kara h isme nahi krte h industrty me 
+
+
+//==========================nesting if ke andar if 
+const balanc = 1000 
+if (balanc< 500) {
+console.log("less than 500")
+} else if(balanc < 700) {
+console.log("less than 700")
+
+}else if (balanc < 800) {
+    console.log("less than 800")
+} else {
+    console.log("GREATER than 800")
+}
 
 
 
+//=======================================\\\
+
+//&& lagane se ye check krta h sabko true hona chaiye nahi to run nhi hoti h 
+
+const userloggedIn = true
+const debitCard = true
+const loggedInfromGoogle = false
+
+if (userloggedIn && debitCard && loggedInfromGoogle) {
+    console.log("allow to buy")
+}
+
+if (loggedInfromGoogle || userloggedIn){
+    console.log("allow to user log in ")
+}  // pipe || se ek condition true honi chaiye bas chahe ek fail ho 
 
