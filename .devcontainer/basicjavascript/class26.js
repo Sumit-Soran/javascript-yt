@@ -86,3 +86,24 @@ if (loggedInfromGoogle || userloggedIn){
     console.log("allow to user log in ")
 }  // pipe || se ek condition true honi chaiye bas chahe ek fail ho 
 
+
+
+//falsy value --> false, 0, -0, BigInt, 0n, "" , null, undefined, Nan
+
+//truthy value ==> "o", 'false' ,string single ya doublecot me kese bhi ," ", [],{},function(){}
+
+
+//object agar empty hai to kese detect krte h 
+
+const emptyObj = {}
+
+if (Object.keys(emptyObj).length === 0 ) {
+    console.log("object empty h .lenght se check krte h ")
+}
+
+//or array check krna ho to kiempty hai ya nahi 
+
+ const useremail = []
+if(useremail.length === 0 ) {
+    console.log("Array is empty")
+}
