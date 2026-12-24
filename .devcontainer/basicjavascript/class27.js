@@ -89,3 +89,14 @@ while (arry < myarry.length) {
     console.log(`value is ${myarry[arry]}`)
   arry = arry+1
 }
+
+
+
+//do while loop me kaam phle hota h condition baad me check hoti h 
+
+let score = 10
+do {
+    console.log(`score is ${score}`);
+    score ++
+    
+} while (score <=10);
